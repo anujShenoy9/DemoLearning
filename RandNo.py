@@ -1,7 +1,7 @@
-import random #this is a lib for ranom no
+import random 
 
-number = random.randint(1, 100) #helps to random a no from1-100
-tries = 0#start from 0
+number = random.randint(1, 100)
+tries = 0
 
 print("guess the number")
 
