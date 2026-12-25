@@ -9,3 +9,6 @@ a = np.array([[2,1],
 b = np.array([5,10])
 x = np.linalg.solve(a,b)
 print(x) #Solve 2x + y = 5 and x + 3y = 10:
+
+v = np.array([3, 4])
+print(np.linalg.norm(v))#lngth of vector
