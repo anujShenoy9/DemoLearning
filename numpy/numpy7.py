@@ -20,6 +20,10 @@ import numpy as np
 # print(e[mask])
 # print(e[e>3])
 
-f = np.array([1,2,3,4,5])
-print(np.where(f>3,"big","small"))
-print(np.where(f<3,"0",f))
+# f = np.array([1,2,3,4,5])
+# print(np.where(f>3,"big","small"))
+# print(np.where(f<3,"0",f))
+
+g = np.array([1,2,3,4,5])
+g += 5
+print(g)
