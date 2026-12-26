@@ -14,3 +14,4 @@ print("AVG of class marks : ", marks.mean())
 
 print("highest marks : ", marks.max())
 
+print("lowest marks : ", marks.min())
