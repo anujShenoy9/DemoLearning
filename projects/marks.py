@@ -1,0 +1,10 @@
+# - Store marks of 10 students in a NumPy array.
+# - Calculate average marks.
+# - Find highest and lowest marks.
+# - Count students who passed.
+# - Sort marks in ascending order.
+# - Calculate the standard deviation.
+
+import numpy as np
+
+marks = np.array([63, 18, 87, 42, 95, 31, 76, 54, 29, 81])
