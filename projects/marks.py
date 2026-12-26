@@ -8,3 +8,7 @@
 import numpy as np
 
 marks = np.array([63, 18, 87, 42, 95, 31, 76, 54, 29, 81])
+passing_marks = 33
+
+print("AVG of class marks : ")
+print(marks.mean())
