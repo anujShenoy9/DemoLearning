@@ -17,3 +17,5 @@ print("lowest marks : ", marks.min())
 
 passed = marks >= passing_marks
 print(passed.sum())
+
+print("sorting marks in ascending order",np.sort(marks))
