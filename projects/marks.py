@@ -19,3 +19,5 @@ passed = marks >= passing_marks
 print(passed.sum())
 
 print("sorting marks in ascending order",np.sort(marks))
+
+print("std dev : ", round(marks.std(),2))
