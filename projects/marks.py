@@ -13,5 +13,7 @@ passing_marks = 33
 print("AVG of class marks : ", marks.mean())
 
 print("highest marks : ", marks.max())
-
 print("lowest marks : ", marks.min())
+
+passed = marks >= passing_marks
+print(passed.sum())
