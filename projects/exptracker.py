@@ -16,3 +16,9 @@ print("Exp exceeded above ₹500 :",exceeded.sum())
 print("Exp of first 3 days :",exp[:3])
 
 print("Exp low to high :",np.sort(exp))
+
+total = exp.sum()
+if total > 3000:
+    print("weekly spending exceeded ₹3,000")
+else:
+    print("weekly spending didnot exceede ₹3,000")
