@@ -9,3 +9,6 @@ print("Avg daily exp :",round(exp.mean()))
 
 print("highest of the week :",exp.max())
 print("lowest of the week  :",exp.min())
+
+exceeded = exp > 500
+print("Exp exceeded above ₹500 :",exceeded.sum())
