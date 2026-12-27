@@ -6,3 +6,6 @@ print("-----Personal Expense Tracker-----")
 print("Total weekly exp: ",exp.sum())
 
 print("Avg daily exp :",round(exp.mean()))
+
+print("highest of the week :",exp.max())
+print("lowest of the week  :",exp.min())
