@@ -14,3 +14,5 @@ exceeded = exp > 500
 print("Exp exceeded above ₹500 :",exceeded.sum())
 
 print("Exp of first 3 days :",exp[:3])
+
+print("Exp low to high :",np.sort(exp))
