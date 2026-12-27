@@ -12,3 +12,5 @@ print("lowest of the week  :",exp.min())
 
 exceeded = exp > 500
 print("Exp exceeded above ₹500 :",exceeded.sum())
+
+print("Exp of first 3 days :",exp[:3])
